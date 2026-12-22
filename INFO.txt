@@ -1,0 +1,320 @@
+SELECT CertificateSerialNo,
+       REPLACE(CertificateSerialNo, '-', '') AS Preview
+FROM [Certificates]
+WHERE CertificateSerialNo LIKE 'TJ%';
+------------------------*-------------------
+UPDATE [Certificates]
+SET CertificateSerialNo = REPLACE(CertificateSerialNo, '-', '')
+WHERE CertificateSerialNo LIKE 'TJ%';
+***********************************************************************
+SELECT CertificateSerialNo,
+       REPLACE(CertificateSerialNo, ' ', '') AS Preview
+FROM [Certificates] 
+WHERE CertificateSerialNo LIKE 'TJ %';
+----------------------------------------------------
+UPDATE [Certificates]
+SET CertificateSerialNo = REPLACE(CertificateSerialNo, ' ', '')
+WHERE CertificateSerialNo LIKE 'TJ %';
+****************************************************************
+SELECT CertificateSerialNo,
+       REPLACE(CertificateSerialNo, ' ', '') AS Preview
+FROM [Certificates]
+WHERE CertificateSerialNo LIKE 'TJ %';
+-----------------*---------
+UPDATE [Certificates]
+SET CertificateSerialNo = REPLACE(CertificateSerialNo, ' ', '')
+WHERE CertificateSerialNo LIKE 'TJ %';
+***********
+SELECT CertificateSerialNo,
+       REPLACE(CertificateSerialNo, ' ', '') AS Preview
+FROM [Certificates]
+WHERE CertificateSerialNo LIKE '% %';
+
+-----------------*-----------------
+
+UPDATE [Certificates]
+SET CertificateSerialNo = REPLACE(CertificateSerialNo, ' ', '')
+WHERE CertificateSerialNo LIKE '% %';
+***********************
+SELECT SizeLength,
+       REPLACE(SizeLength, '""', '"') AS Preview
+FROM [Certificates]
+WHERE SizeLength LIKE '%"%';
+
+
+
+https://admin.monsterasp.net/
+----------details---------- 
+Email:	shadab.jsr@gmail.com
+Password:	Cc6=3?wZA7%h
+Control Panel:	https://admin.monsterasp.net
+******************************************
+
+sara filename note pad may likhny ka command 
+
+dir /b *.pdf > FileList.txt
+*****************************
+
+TJ2190665
+
+IS MAY TJ K BAD - LGANAY KA CODE 
+=REPLACE(A2,3,0,"-")
+************************************
+
+
+
+https://admin.monsterasp.net/
+Visual Studio access WebDeploy login details
+-----------------------------------------------
+Server : 
+site99211.siteasp.net
+
+Port:21 FTP / FTPS · 22 SFTP / SCP
+Login: site99211
+Password:3z?F-Lp7x5B_
+WebFTP :https://webftp.monsterasp.net
+FTP / SFTP access
+---------------------
+Server:site103020.siteasp.net
+
+Port:21 FTP / FTPS · 22 SFTP / SCP
+Login: site103020
+Password : Hz8@_2AjxQ#5
+Website root: \wwwroot
+Upload your files here — this is the document root of the site.
+WebFTP :https://webftp.monsterasp.net
+
+
+database info:
+----------
+Server:  db76658.public.databaseasp.net
+Port: 1433 MSSQL
+id : db76658
+pwd: oM-25!pR?J3j
+connection string : Server=db76658.public.databaseasp.net; Database=db76658; User Id=db76658; Password=oM-25!pR?J3j; Encrypt=True; TrustServerCertificate=True; MultipleActiveResultSets=True;
+
+
+***********************************
+
+JWT key configure CHAKE KRNAY KA ACODE HAI 
+dotnet user-secrets init --project TCMS.Api
+---------
+
+$keyBytes = New-Object byte[] 48
+[System.Security.Cryptography.RandomNumberGenerator]::Fill($keyBytes)
+$jwtKey = [Convert]::ToBase64String($keyBytes)
+dotnet user-secrets set "Jwt:Key" "$jwtKey" --project TCMS.Api
+dotnet user-secrets set "Jwt:Issuer" "TCMS.Api" --project TCMS.Api
+dotnet user-secrets set "Jwt:Audience" "TCMS.Web" --project TCMS.Api
+----
+dotnet user-secrets list --project TCMS.Api
+--------------------------
+ADD 
+dotnet user-secrets set "AdminSeed:Email" "shadab.jsr@gmail.com" --project TCMS.Api
+dotnet user-secrets set "AdminSeed:Password" "Kabira@123" --project TCMS.Api
+
+
+MULTIPLE SERCHR KA FORMULA IN EXCEL 
+FILTER AND SIMILER VALUE MATCH AND RESULTFORMULA 
+______________________________________________
+
+=IF(M3="","",FILTER(D3:J15000,ISNUMBER(SEARCH(M3,E3:E15000)),"No Match"))
+***************************************************************************
+
+Migration Create Karein:multi projet par:
+-------------------------------------------
+dotnet ef migrations add MakeWorkerColumnsNullable --project ManpowerSystem.Infrastructure --startup-project ManpowerSystem.API
+**************************************************************************************************************
+Database Update Karein:
+-------------------------
+dotnet ef database update --project ManpowerSystem.Infrastructure --startup-project ManpowerSystem.API
+************************************************************************************************************
+
+project local run krnay k liya 
+dotnet run --urls="http://localhost:5263"
+***************************
+PROJECT CREATE K LIYA 
+
+dotnet new webapi -n MyApi --use-controllers
+cd MyApi
+dotnet run
+****************************
+
+migration k liya code 
+---------------------
+dotnet ef migrations add [file name]
+dotnet ef database update
+***********************************
+migration scipt generate hoa 
+------------------------------------
+dotnet ef migrations script
+
+*****************************************
+publish api code 
+---------------
+dotnet publish -c Release -o ./publish
+---------*****-------------------------
+https://admin.monsterasp.net/
+----------details---------- 
+Email:	shadab.jsr@gmail.com
+Password:	Cc6=3?wZA7%h
+Control Panel:	https://admin.monsterasp.net
+--------------FTP Details--------------
+FTP Server: site84832.siteasp.net
+FTP Login: site84832
+EXCEL MAY DO COLUMN HAI EK COLUMN may multiple data hai awr dusra column may hum kuch data pest kiya ab result kya hoga agar hum jo pest kiya huwa data say jo matcha kry ga A column woh cel higligite ho jay ga
+--------------------
+Ji bilkul. Aapka requirement ye hai:
+
+Column A → multiple records/data hain.
+Column B → aapne kuch data paste kiya hai.
+Jo value Column B mein hai aur Column A mein bhi match hoti hai, us Column A ki cell highlight ho jaye. ✅
+Excel mein Conditional Formatting formula
+
+Maan lijiye:
+
+A2:A10000 = main data
+B2:B10000 = pasted data
+
+Step 1: Column A ka range select karein, jaise:
+
+A2:A10000
+
+Step 2:
+Home → Conditional Formatting → New Rule → Use a formula to determine which cells to format
+
+Step 3: Ye formula lagayein:
+
+=COUNTIF($B:$B,A1)>0
+
+=COUNTIF($B:$B,"*"&RIGHT(A2,4))>0
+
+
+Step 4: Format → Fill mein apna highlight color select karein → OK.
+
+Result
+
+Example:
+
+Column A	Column B
+1001	1003
+1002	1005
+1003 🟨	1007
+1004	
+1005 🟨
+
+-*************************-
+
+
+
+
+
+
+FTP Password: 9Sh=Mo?8m!2W
+WebFTP interface: webftp.monsterasp.net
+-------------------******------------------------
+
+--------------connection detail--------------------------
+server/hostname:db63536.databaseasp.net
+Port:	1433
+login: db63536
+password: Kabira@123
+WebMSSQL: 	https://webmssql.monsterasp.net     (web management interface )
+local connection string: "Server=db64834.databaseasp.net; Database=db64834; User Id=db64834; Password=********; Encrypt=False; MultipleActiveResultSets=True;"  
+
+public connection string : "Server=db64834.public.databaseasp.net; Database=db64834; User Id=db64834; Password=********; Encrypt=True; TrustServerCertificate=True; MultipleActiveResultSets=True;"
+
+**************************************************
+C:\Users\Admin\source\repos\StoreMaterialCapture
+local string: // "DefaultConnection": "Server=SHADAB-DC\\SQLEXPRESS;Database=ManpowerManagementDB;Trusted_Connection=True;TrustServerCertificate=True;"
+--------------------------------------------------------------------
+dotnet publish StoreMaterialCapture.csproj -f net10.0-android -c Release -p:AndroidPackageFormat=apk -p:AndroidKeyStore=true -p:AndroidSigningKeyStore=Keys\StoreMaterialCapture.keystore -p:AndroidSigningStorePass=store@123 -p:AndroidSigningKeyAlias=storematerial -p:AndroidSigningKeyPass=store@123
+-----------------------------------------------------------------------------------------------------------
+dotnet publish DuliApp.csproj -f net10.0-android -c Release -p:AndroidPackageFormat=apk -p:AndroidKeyStore=true -p:AndroidSigningKeyStore=Keys\DuliApp.keystore -p:AndroidSigningStorePass=duli@123 -p:AndroidSigningKeyAlias=storematerial -p:AndroidSigningKeyPass=duli@123
+
+
+build command in MAUI KA 
+---------
+dotnet publish -f net10.0-android -c Release -p:AndroidPackageFormats=apk -v:minimal
+--------HOW TO PUBLISH -----------------------
+dotnet publish -f net10.0-android -c Release
+
+----------
+C:\Users\Admin\source\repos\StoreMaterialCapture
+dotnet build -t:Run -f net10.0-android
+"C:\Program Files (x86)\Android\android-sdk\platform-tools\adb.exe" devices -l
+
+
+AUTO INCREMENT SNO FORMULA 
+------------------------------ AGARA BCOLUMN KHALI RHY GA TO NHI HOA --]
+=IF(B2="","",COUNTA($B$2:B2))
+--------------------------------- 
+
+STOCK ALERT FORMULA 
+------------------------
+
+=IF(O3<J3,"🔴 Critical Alert",IF(O3<=L3,"🟡 Generate Purchase Request",IF(O3>K3,"🔵 Overstock Warning","🟢 Stock OK")))
+-------------------------------
+
+
+DATE EXPIRY ALER FORMULA  IN EXCEL 
+=IF(K4="","",IF(K4<TODAY()-182,"❌ Expired",IF(K4=TODAY(),"🔴 Expires Today",IF(K4=TODAY()+1,"🟡 Expires Tomorrow","VALID"))))
+----------------------------------------------------------------------------------------------------------------------------------
+
+
+migration list dekhny k liy 
+------------------
+dotnet ef migrations list --project AMS.Persistence --startup-project AMS.API
+-------------------------
+
+add migration
+-----------------
+dotnet ef migrations add AddWorkingHoursToAttendance --project AMS.Persistence --startup-project AMS.API
+--------------------------------------------------------------------------------------------------------
+update database  
+------------------
+dotnet ef database update --project AMS.Persistence --startup-project AMS.API
+-------------------------------------------------------------------------------
+EK SATH KISI FILE KO SECURITY UNBLOCK KRNAY K LIY COMMAND 
+Get-ChildItem "D:\MRR" -Recurse | Unblock-File
+
+
+
+----FILE INDEX---------- COLUMN AUTOMATIC INDEX PARTICULARE WISE --------------
+=IF(I4="","",
+IF(COUNTIF($I$3:I4,I4)=1,1,
+IF(I4=I3,B3+1,
+MAX(IF($I$4:I3=I4,$B$3:B3))+1)))
+----------------------------------
+
+
+
+HOW TO FIND DUBLICATE ROW IN EXCEL 
+----------------------------------------
+=COUNTIFS(E:E,E34,F:F,F34,H:H,H34,I:I,I34)>1
+
+**************************************************
+ HOW TO FILTER AS PER NAME UNIQULY 
+Name ke hisab se unique filter ho.
+-----------------------------------
+=FILTER(A2:C7,MATCH(C2:C7,C2:C7,0)=ROW(C2:C7)-ROW(C2)+1)
+
+Yeh dega:
+
+sno	city	name
+1	jamshedpur	Shadab
+4	steel city	Alam
+6	mango	Khan
+
+-----------------------------------------
+
+file ko ek sath txt file may likhny ka trika 
+dir /b *.pdf > file.txt
+
+----LENGTH REMOVE -----
+=LEFT(A2,LEN(A2)-7)
+	REMOVE "." EXTENSON IN EXCEL 
+=LEFT(A2,(FIND(".",A2)-1))
+
+
+boss printer password:yzwt1t2n4u0
